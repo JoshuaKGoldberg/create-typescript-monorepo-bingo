@@ -13,7 +13,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: octoguide/bot@95f70efd5aebcda2de8595fbd0a413db48bcfd58 # 0.33.3
+      - uses: octoguide/bot@57a4b52f285ecbca1504f8449feb03a7674df975 # 0.33.4
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           rules: |-
