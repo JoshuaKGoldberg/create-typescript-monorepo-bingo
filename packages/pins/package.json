@@ -29,7 +29,7 @@
     "eslint-plugin-yml": "3.10.1",
     "jiti": "2.7.0",
     "knip": "6.53.0",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "nx": "24.1.1",
     "oxfmt": "0.81.0",
     "prettier": "3.10.2",
