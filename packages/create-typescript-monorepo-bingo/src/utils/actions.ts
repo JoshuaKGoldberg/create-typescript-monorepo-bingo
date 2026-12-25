@@ -16,7 +16,7 @@ const actionVersions: Partial<Record<string, readonly [version: string, digest: 
     'v0.3.1',
     '97096fbe9cde74fcae784df963274998e0090a7c',
   ], // renovate: datasource=github-tags depName=marcalexiei/changesets-release-commenter
-  'octoguide/bot': ['0.33.4', '57a4b52f285ecbca1504f8449feb03a7674df975'], // renovate: datasource=github-tags depName=octoguide/bot
+  'octoguide/bot': ['0.33.5', '59ee4cb19c52963f3f702870691a418bb043922b'], // renovate: datasource=github-tags depName=octoguide/bot
   'peter-evans/create-pull-request': ['v8.1.4', '197560e40247a4a511e4a792e6dbcfbcabd37b03'], // renovate: datasource=github-tags depName=peter-evans/create-pull-request
   'pnpm/setup': ['v3.2.0', '731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'], // renovate: datasource=github-tags depName=pnpm/setup
 };
