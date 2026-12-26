@@ -5,7 +5,7 @@ import type { RootOptions } from '../options.ts';
  */
 const actionVersions: Partial<Record<string, readonly [version: string, digest: string]>> = {
   'actions/checkout': ['v7.0.1', '3d3c42e5aac5ba805825da76410c181273ba90b1'], // renovate: datasource=github-tags depName=actions/checkout
-  'actions/create-github-app-token': ['v3.4.0', 'f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'], // renovate: datasource=github-tags depName=actions/create-github-app-token
+  'actions/create-github-app-token': ['v3.5.0', 'acaece7d8da19e4b5d04e168913c70a76932682e'], // renovate: datasource=github-tags depName=actions/create-github-app-token
   'changesets/action': ['v2.2.0', '8e7ff653316c02f4d48119ea3c54515d9625d65a'], // renovate: datasource=github-tags depName=changesets/action
   'codecov/codecov-action': ['v7.1.1', '303a32d7a59b442fa8d48b6a1cc6825c09c847a5'], // renovate: datasource=github-tags depName=codecov/codecov-action
   'JoshuaKGoldberg/all-contributors-auto-action': [
